@@ -64,7 +64,7 @@ export default function LandingPage() {
           handle: "@amrsultan",
           testimonial: "ممتاز جودة وسرعة في التوصيل وطعم جميل",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/top-view-romantic-table-setting-with-copy-space_23-2148243806.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/top-view-romantic-table-setting-with-copy-space_23-2148243806.jpg?_wi=1",
           imageAlt: "delicious crepe food photography",
         },
         {
@@ -72,7 +72,7 @@ export default function LandingPage() {
           handle: "@fares",
           testimonial: "المكان زحمه وده دليل انهم كويسين فعلا",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/from-frame-near-pizza-ingredients_23-2147772079.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/from-frame-near-pizza-ingredients_23-2147772079.jpg?_wi=1",
           imageAlt: "delicious crepe food photography",
         },
         {
@@ -80,7 +80,7 @@ export default function LandingPage() {
           handle: "@ahmed",
           testimonial: "الأكل طعمه جميل والناس معاملتها كويسه",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/friends-eating-conversating-restaurant_23-2148006709.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/friends-eating-conversating-restaurant_23-2148006709.jpg?_wi=1",
           imageAlt: "delicious crepe food photography",
         },
         {
@@ -88,7 +88,7 @@ export default function LandingPage() {
           handle: "@osama",
           testimonial: "ما يميزه تنوع الأكل",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/woman-taking-photo-bowl-with-salad-smoothie_23-2149277979.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/woman-taking-photo-bowl-with-salad-smoothie_23-2149277979.jpg?_wi=1",
           imageAlt: "delicious crepe food photography",
         },
         {
@@ -96,11 +96,11 @@ export default function LandingPage() {
           handle: "@ibrahim",
           testimonial: "مطعم متخصص في عمل الكريبات والبيتزا",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/group-friends-eating-restaurant_23-2148395390.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/group-friends-eating-restaurant_23-2148395390.jpg?_wi=1",
           imageAlt: "delicious crepe food photography",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/top-view-romantic-table-setting-with-copy-space_23-2148243806.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/top-view-romantic-table-setting-with-copy-space_23-2148243806.jpg?_wi=2"
       imageAlt="Qatmah delicious crepe"
       mediaAnimation="slide-up"
       avatars={[
@@ -155,7 +155,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       title="ليش مطعم قطمه؟"
       description="نحن ملتزمون بتقديم أعلى معايير النظافة والجودة. خلطاتنا السرية وسرعة التحضير جعلتنا الخيار الأول لمحبي الكريب والبيتزا في المنطقة. دليفري سريع يوصلك طلبك ساخن وطازج."
-      imageSrc="http://img.b2bpic.net/free-photo/from-frame-near-pizza-ingredients_23-2147772079.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/from-frame-near-pizza-ingredients_23-2147772079.jpg?_wi=2"
       imageAlt="Our fresh ingredients"
     />
   </div>
@@ -206,7 +206,7 @@ export default function LandingPage() {
           quote: "سرعة في التوصيل وطعم جميل",
           name: "Amr Sultan",
           role: "عميل مميز",
-          imageSrc: "http://img.b2bpic.net/free-photo/friends-eating-conversating-restaurant_23-2148006709.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/friends-eating-conversating-restaurant_23-2148006709.jpg?_wi=2",
         },
         {
           id: "2",
@@ -214,7 +214,7 @@ export default function LandingPage() {
           quote: "المكان زحمه وده دليل انهم كويسين فعلا",
           name: "فارس حسن",
           role: "مرشد محلي",
-          imageSrc: "http://img.b2bpic.net/free-photo/woman-taking-photo-bowl-with-salad-smoothie_23-2149277979.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/woman-taking-photo-bowl-with-salad-smoothie_23-2149277979.jpg?_wi=2",
         },
         {
           id: "3",
@@ -222,7 +222,7 @@ export default function LandingPage() {
           quote: "الأكل طعمه جميل والناس معاملتها كويسه",
           name: "Ahmed Rashed",
           role: "مرشد محلي",
-          imageSrc: "http://img.b2bpic.net/free-photo/group-friends-eating-restaurant_23-2148395390.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/group-friends-eating-restaurant_23-2148395390.jpg?_wi=2",
         },
         {
           id: "4",
